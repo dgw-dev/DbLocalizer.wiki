@@ -89,7 +89,7 @@ Once you have generated your keys, you should remove the "GenerateKey" API in th
 ### Getting The Token
 Once you have your AppKey you can gain a valid Bearer Token by call the "GetToken" API in the SecurityController and passing in "AppKeyValue" value. e.g.
 
-[![image]()](https://github.com/user-attachments/assets/10456679-e706-4a95-878f-3bbb024608c7)
+![Postman example API call](https://github.com/user-attachments/assets/10456679-e706-4a95-878f-3bbb024608c7)
 
 
 
