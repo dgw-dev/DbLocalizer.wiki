@@ -43,3 +43,5 @@ Here you can add the cultures that you wish to support in your implementation. T
 Here we set preferences and properties that will be used to build a schema representation of your database. It is important not to change the schema of this file as it deserializes to the Database class in the Entities project. Lets look at each one. 
 * `"Name": "LocalizationTest",` // The name of your database
 * `"ConnectionStringName": "LocalizationTest",` // This should map exactly to the name of your connection string in appSettings.Development.json
+* `"SourceLocale": "en-US",` // The source language that will be sent to the TMS e.g "en-US"
+* `"LocalizedTableSuffix": "Localized",` // The table suffix identifying a localized table. e.g. "ProductsLocalized"
