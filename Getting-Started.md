@@ -3,7 +3,12 @@ The base version of the app makes the assumption that localizable database data 
 
 Simple Db Schema Design
 
-Lets assume we have a Products table which contains two localizable fields.
+Lets assume we have a Products table which contains two localizable fields, "ProductName" and "ProductDetails".
 
 ![Products Table](https://github.com/user-attachments/assets/b8f2b670-4443-4e9a-9ee3-80a8300c1e16)
+
+We would also have a Localized version of this data stored in a table such as below.
+
+![Products Localized Table](https://github.com/user-attachments/assets/cb07f5cb-fddf-4f9c-93d8-dee84337d41a)
+
 
