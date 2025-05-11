@@ -13,6 +13,8 @@ We would also have a Localized version of this data stored in a table such as be
 
 ![Products Localized Table](https://github.com/user-attachments/assets/cb07f5cb-fddf-4f9c-93d8-dee84337d41a)
 
+Given the following SQL query, we can easily return the values for our products in any culture that is supported.
+
 ## Configuration
 ### appSettings.Development.json
 For the moment lets just change the ConnectionStrings and CorsOrigins values. However before you change the connection string, you will need to configure the _dbCredentials Dictionary in the DbCredentialsManager class, which can be found in the Entities/DAL directory.
