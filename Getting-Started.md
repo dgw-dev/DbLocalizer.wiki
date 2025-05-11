@@ -27,8 +27,12 @@ So that we don't expose the database username and password in the appSettings fi
     }
 };`
 
-Now that you've specified the connectionstring name, username and password values in the DbCredentialsManager class, you can now update the appSettings.Development.json "ConnectionStrings" properties. Be sure to leave the string format placeholders in place of user id and password in your connection string.
+Now that you've specified the connectionstring name, username and password values in the DbCredentialsManager class, you can now update the appSettings.Development.json "ConnectionStrings" collection. Be sure to leave the string format placeholders in place of user id and password in your connection string.
 
 `"ConnectionStrings": {
   "LocalizationTest": "Server=localhost;Initial Catalog=LocalizationTest;User Id={0};Password={1};MultipleActiveResultSets=True;TrustServerCertificate=True"
 },`
+
+You can also specify the correct development URL for "CorsOrigins". The other settings we will cover later.
+
+### Cultures.json
