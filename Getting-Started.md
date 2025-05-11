@@ -15,6 +15,6 @@ We would also have a Localized version of this data stored in a table such as be
 
 ## Configuration
 ### appSettings.Development.json
-For the moment lets just change the **ConnectionStrings **and **CorsOrigins **values. However before you change the connection string, you will need to configure the **_dbCredentials ** Dictionary in the **DbCredentialsManager **class, which can be found in the **Entities/DAL** directory.
-So that we don't expose the database username and password in the appSettings file, we store these values in the **_dbCredentials ** Dictionary. These values will be injected when we build the Database objects later.
+For the moment lets just change the ConnectionStrings and CorsOrigins values. However before you change the connection string, you will need to configure the _dbCredentials Dictionary in the DbCredentialsManager class, which can be found in the Entities/DAL directory.
+So that we don't expose the database username and password in the appSettings file, we store these values in the _dbCredentials Dictionary. These values will be injected when we build the Database objects later.
 
