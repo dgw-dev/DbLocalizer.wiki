@@ -13,6 +13,10 @@ We would also have a Localized version of this data stored in a table such as be
 
 ![Products Localized Table](https://github.com/user-attachments/assets/cb07f5cb-fddf-4f9c-93d8-dee84337d41a)
 
+Lets assume our [dbo].[Products] table contains records for common tools.
+
+![SQL Query Result of the Products table](https://github.com/user-attachments/assets/61df7b0b-7c45-4205-8e0a-2411168e8aab)
+
 Given the following SQL query, we can easily return the values for our products in any culture that is supported.
 
 `SELECT P.[ProductId]
@@ -25,7 +29,7 @@ Given the following SQL query, we can easily return the values for our products 
 
 Which would give the following result
 
-![SQL Query result](https://github.com/user-attachments/assets/753daba6-0782-49bd-b2df-ba3d885a4056)
+![SQL Query result of the Products Localized table](https://github.com/user-attachments/assets/753daba6-0782-49bd-b2df-ba3d885a4056)
 
 
 ## Configuration
