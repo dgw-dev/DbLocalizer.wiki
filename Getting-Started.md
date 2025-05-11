@@ -69,3 +69,6 @@ Here we set preferences and properties that will be used to build a schema repre
 * `"DbTable": []` // An array of tables within the TableLevelExclusions object
 * `"FullTableName": "[dbo].[Products]"` // DbTable property that must contain the fully qualified table name plus schema value
 * `"ColumnExclusions": []` Table level columns with valid data types that should not be included in the export
+
+### smartlingSettings.json
+The values required in this file will depend on how you have set up your Smartling account, however it's important not to change the schema of this file as it deserializes to Smartling classes within the Entities project. In particular the values within the `"smartling": {}` object should not be changed as these map directly to values in the export json file that will be sent to Smartling, allowing it to format the job correctly.
