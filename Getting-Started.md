@@ -16,6 +16,7 @@ We would also have a Localized version of this data stored in a table such as be
 Given the following SQL query, we can easily return the values for our products in any culture that is supported.
 
 ## Configuration
+There are several json configuration files in the DbLocalizer project root which will require editing before you can get up and running.
 ### appSettings.Development.json
 For the moment lets just change the ConnectionStrings and CorsOrigins values. However before you change the connection string, you will need to configure the _dbCredentials Dictionary in the DbCredentialsManager class, which can be found in the Entities/DAL directory.
 So that we don't expose the database username and password in the appSettings file, we store these values in the _dbCredentials Dictionary. These values will be injected when we build the Database objects later. We'll use the example included in the code.
@@ -27,7 +28,7 @@ So that we don't expose the database username and password in the appSettings fi
     }
 };`
 
-Now that you've specified the connectionstring name, username and password values in the DbCredentialsManager class, you can now update the appSettings.Development.json "ConnectionStrings" collection. Be sure to leave the string format placeholders in place of user id and password in your connection string.
+Now that you've specified the connectionstring name, username and password values in the DbCredentialsManager class, you can now update the appSettings.Development.json "ConnectionStrings" collection. Be sure to leave the string format placeholders, {0}{1},  in place of the user id and password values in your connection string.
 
 `"ConnectionStrings": {
   "LocalizationTest": "Server=localhost;Initial Catalog=LocalizationTest;User Id={0};Password={1};MultipleActiveResultSets=True;TrustServerCertificate=True"
@@ -36,3 +37,7 @@ Now that you've specified the connectionstring name, username and password value
 You can also specify the correct development URL for "CorsOrigins". The other settings we will cover later.
 
 ### Cultures.json
+Here you can add the cultures that you wish to support in your implementation. These cultures will be what are sent to the TMS specifying what languages you wish your content to be translated into.
+
+### Databases.json
+Here we set preferences and properties that will be used to build a schema representation of your database. It is important not to change the schema of this file as it deserializes to the Database class in the Entities project. Lets look at each one. 
