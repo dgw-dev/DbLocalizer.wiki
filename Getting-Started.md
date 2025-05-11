@@ -20,3 +20,15 @@ Given the following SQL query, we can easily return the values for our products 
 For the moment lets just change the ConnectionStrings and CorsOrigins values. However before you change the connection string, you will need to configure the _dbCredentials Dictionary in the DbCredentialsManager class, which can be found in the Entities/DAL directory.
 So that we don't expose the database username and password in the appSettings file, we store these values in the _dbCredentials Dictionary. These values will be injected when we build the Database objects later.
 
+`private readonly Dictionary<string, DbCredentials> _dbCredentials = new Dictionary<string, DbCredentials>()
+{
+    {
+        "<CONNECTIONSTRINGNAME>", new DbCredentials() { Username = "<USERNAME>", Password = "<PASSWORD>"}
+    }
+};`
+
+Now that you've specified the connectionstring name, username and password values in the DbCredentialsManager class, you can now update the appSettings.Development.json "ConnectionStrings" properties. Be sure to leave the string format placeholders in place of user and password in your connection string.
+
+`"ConnectionStrings": {
+  "LocalizationTest": "Server=localhost;Initial Catalog=LocalizationTest;User Id={0};Password={1};MultipleActiveResultSets=True;TrustServerCertificate=True"
+},`
