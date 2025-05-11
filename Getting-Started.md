@@ -3,7 +3,7 @@ The base version of the app makes the assumption that localizable database data 
 
 See below for the example schema we'll be using to demonstrate how to use the application. 
 
-Simple Db Schema Design
+### Simple Db Schema Design
 
 Lets assume we have a Products table which contains two localizable fields, "ProductName" and "ProductDetails".
 
@@ -14,5 +14,6 @@ We would also have a Localized version of this data stored in a table such as be
 ![Products Localized Table](https://github.com/user-attachments/assets/cb07f5cb-fddf-4f9c-93d8-dee84337d41a)
 
 ## Configuration
-
+### appSettings.Development.json
+For the moment lets just change the ConnectionStrings and CorsOrigins values. However before you change the connection string, you will need to configure the _dbCredentials Dictionary in the DbCredentialsManager class, which can be found in the Entities/DAL directory.
 
