@@ -72,3 +72,20 @@ Here we set preferences and properties that will be used to build a schema repre
 
 ### smartlingSettings.json
 The values required in this file will depend on how you have set up your Smartling account, however it's important not to change the schema of this file as it deserializes to Smartling classes within the Entities project. In particular the values within the `"smartling": {}` object should not be changed as these map directly to values in the export json file that will be sent to Smartling, allowing it to format the job correctly.
+
+### SecureKeysManager CLass
+The final step is to set up securing the APIs. There is no log in facility in DbLocalizer so APIs are secured by the use of an App Key to authenticate and produce a valid Bearer Token using a JWTSecretKey value. The Bearer Token must be included with every request to APIs that require authorization.
+
+In the SecurityController there is a commented out API called "GenerateKey" you can use to generate the required key values for the "SecureKeys" Dictionary in the SecureKeysManager class. You will need a new value for each entry e.g.
+
+`public static Dictionary<string, string> SecureKeys { get; set; } = new Dictionary<string, string>()
+{
+    { "jwtSecretKey", "NFL+X6v46RV6zS/AOqDgO9YtyFmutcwtxklNah7YRWw=" },
+    { "appKey", "oG6kxiWrZoYHafEqvjCTd8apdQW/zTEmPGkpUIELwTs=" },
+};`
+
+Once you have generated your keys, you should remove the "GenerateKey" API in the SecurityController before deploying to a hosted environment.
+
+
+
+
