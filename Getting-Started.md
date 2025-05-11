@@ -45,3 +45,10 @@ Here we set preferences and properties that will be used to build a schema repre
 * `"ConnectionStringName": "LocalizationTest",` // This should map exactly to the name of your connection string in appSettings.Development.json
 * `"SourceLocale": "en-US",` // The source language that will be sent to the TMS e.g "en-US"
 * `"LocalizedTableSuffix": "Localized",` // The table suffix identifying a localized table. e.g. "ProductsLocalized"
+* `"TableExclusions": []` // An array of tables that should not be included in the export
+* `"ExportDataTypes": []` // The valid data types that will be evaluated for exporting string data
+* `"ColumnExclusions": []` // Columns that should not be evaluated during the export (Global - All Tables)
+* `TableLevelExclusions": {}` // Object that contains more granular table level parameters
+* `"DbTable": []` // An array of tables within the TableLevelExclusions object
+* `"FullTableName": "[dbo].[Products]"` // DbTable property that must contain the fully qualified table name plus schema value
+* `"ColumnExclusions": []` Table level columns that should not be included in the export
