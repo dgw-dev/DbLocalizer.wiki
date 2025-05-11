@@ -13,4 +13,6 @@ We would also have a Localized version of this data stored in a table such as be
 
 ![Products Localized Table](https://github.com/user-attachments/assets/cb07f5cb-fddf-4f9c-93d8-dee84337d41a)
 
+## Configuration
+
 
