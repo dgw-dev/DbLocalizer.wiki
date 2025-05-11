@@ -15,6 +15,19 @@ We would also have a Localized version of this data stored in a table such as be
 
 Given the following SQL query, we can easily return the values for our products in any culture that is supported.
 
+`SELECT P.[ProductId]
+      ,L.[ProductName]
+      ,L.[ProductDetails]
+      ,[InternalRefCode]
+  FROM [LocalizationTest].[dbo].[Products] AS P
+  INNER JOIN [dbo].[ProductsLocalized] AS L ON (P.ProductId = L.ProductId)
+  WHERE L.CultureCode = 'fr-FR'`
+
+Which would give the following result
+
+![SQL Query result](https://github.com/user-attachments/assets/753daba6-0782-49bd-b2df-ba3d885a4056)
+
+
 ## Configuration
 There are several json configuration files in the DbLocalizer project root which will require editing before you can get up and running.
 ### appSettings.Development.json
