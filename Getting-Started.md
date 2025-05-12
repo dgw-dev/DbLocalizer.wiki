@@ -87,7 +87,7 @@ In the SecurityController there is a commented out API called "GenerateKey" you 
 Once you have generated your keys, you should remove the "GenerateKey" API in the SecurityController before deploying to a hosted environment.
 
 ### Getting The Token
-Once you have your AppKey you can gain a valid Bearer Token by call the "GetToken" API in the SecurityController and passing in "AppKeyValue" value. e.g.
+Once you have your AppKey you can gain a valid Bearer Token by calling the "GetToken" API in the SecurityController and passing in "AppKeyValue" value. e.g.
 
 ![Postman example API call](https://github.com/user-attachments/assets/10456679-e706-4a95-878f-3bbb024608c7)
 
